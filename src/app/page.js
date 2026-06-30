@@ -42,7 +42,7 @@ export default function Home() {
     setError(null);
 
     try {
-      const res = await fetch("http://localhost:8000/api/research/stream", {
+      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/research/stream`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ topic: finalTopic }),
