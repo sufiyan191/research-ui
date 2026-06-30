@@ -273,7 +273,7 @@ export default function Home() {
                   className="bg-white rounded-2xl shadow-[0_8px_30px_rgba(124,110,240,0.12)] p-6 mb-8"
                 >
                   <p className="text-xs tracking-wide text-sage uppercase mb-4 font-medium">
-                    Critic's notes
+                    Critic&apos;s notes
                   </p>
                   <article className="prose-dispatch text-[14px] text-ink-soft leading-relaxed">
                     <ReactMarkdown remarkPlugins={[remarkGfm]}>
@@ -286,6 +286,17 @@ export default function Home() {
           </motion.div>
         )}
       </AnimatePresence>
+
+      <div className="fixed bottom-4 left-1/2 z-20 -translate-x-1/2 pointer-events-none">
+        <div className="w-[min(92vw,560px)] rounded-full border border-white/70 bg-gradient-to-r from-violet/90 via-violet-deep/90 to-fuchsia-400/80 px-4 py-3 text-center shadow-[0_12px_35px_rgba(91,79,209,0.35)] backdrop-blur-md sm:px-5 sm:py-2.5">
+          <p
+            className="text-[10px] font-semibold uppercase tracking-[0.24em] text-transparent bg-gradient-to-r from-white via-violet-50 to-white bg-clip-text drop-shadow-[0_1px_1px_rgba(0,0,0,0.18)] sm:text-sm"
+            style={{ fontFamily: '"Nunito Sans", "Segoe UI", sans-serif' }}
+          >
+            DEVELOPED BY SUFIYAN AHMAD
+          </p>
+        </div>
+      </div>
     </main>
   );
 }
